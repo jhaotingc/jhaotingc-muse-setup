@@ -1,0 +1,5 @@
+name: tracker_space_design
+title: Build tracker spaces as viewing and copying tools
+description: Build a tracker space the user populates through chat as a view-only overview, group and item hierarchy with copyable full fields, the deciding attribute emphasized, aliases for one entity merged into a single group with duplicates removed from counts, separate portals split with their own labelled login buttons, every official login button address verified, and settled flags cleared in the same edit round, without default add, edit or delete controls.
+category: Personal planning
+include_in_prompt: false

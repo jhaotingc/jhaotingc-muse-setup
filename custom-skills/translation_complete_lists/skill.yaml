@@ -1,0 +1,8 @@
+name: translation_complete_lists
+title: Translate non-Chinese photos and lists completely
+description: Translate all visible text in any non-Chinese photo the user shows (menu, sign, label, notice, screen, packaging) completely, and every item of a menu, price list or catalogue in source order with prices and position mapping, instead of a sample or highlights.
+category: Writing
+include_in_prompt: false
+amends:
+  skill: translation
+  reviewed_revision: 3cde4555739a3aae1819c0eaa7a6b3b38707bee48c75218180bb66d6cbcd65b1

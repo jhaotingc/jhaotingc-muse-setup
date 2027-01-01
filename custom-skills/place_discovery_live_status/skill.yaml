@@ -1,0 +1,8 @@
+name: place_discovery_live_status
+title: Verify live business status and usable hours before recommending places
+description: Require a live Google Maps listing status check before recommending a place, with a brand official site or store locator and a constructed maps link never counted as that check and a maps closed status winning any conflict, even when the user is walking and wants a quick option, that day's hours and route derived walk time checked against the user's time window, a candidate that matches the kind of place asked for, exactly one store page Google Maps link confirmed to resolve at the first mention of every named place in a plan with no directions link, route card or map widget even when travel times are compared, a check that the exact product sought is sold at the counter named, and a plain language explanation plus a copyable code block for foreign language place names. Filter tourist oriented picks out of a plain local food ask, and put a copyable name and exact address code block beside each recommended place link.
+category: Travel and local plans
+include_in_prompt: false
+amends:
+  skill: place_discovery
+  reviewed_revision: 5fc565127f5254831ed35dfb480a0c5eae3613f51a368cb57622b7beb1a5bf4d

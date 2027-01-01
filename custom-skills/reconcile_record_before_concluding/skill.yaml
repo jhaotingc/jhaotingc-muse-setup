@@ -1,0 +1,5 @@
+name: reconcile_record_before_concluding
+title: Reconcile the record before concluding
+description: Reconcile the full recorded set and each item status before claiming a record is wrong, listing what is undone including items the user or others could have finished offline, presenting a multi-part plan as complete, totalling a trip or event cost across card transactions, confirmation emails and cash for every traveler including charges made long before travel, reporting paired private and public versions as in sync, calling a public link updated, proposing cleanup of paused scheduled tasks before classifying why each is paused, or pausing a recurring report on inferred vacation or travel instead of the user's instruction.
+category: Work and knowledge
+include_in_prompt: false
